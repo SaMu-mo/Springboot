@@ -36,6 +36,7 @@ public class ProductoService {
             Producto p = existente.get();
             p.setNombre(nuevo.getNombre());
             p.setPrecio(nuevo.getPrecio());
+            p.setStock(nuevo.getStock()); // Agregado a mano
             return Optional.of(p);
         }
         return Optional.empty();
